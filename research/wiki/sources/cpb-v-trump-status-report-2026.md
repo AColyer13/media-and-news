@@ -1,0 +1,49 @@
+# CPB v. Trump, joint status report, January 5, 2026
+
+Wiki status: KEEP
+
+Opened 2026-11-30 at the PDF address in footnote 6 of [[crs-r48545-public-broadcasting]]: [Document 46](https://assets.alm.com/74/46/444542bc4f8c888745ebf0ba3695/gov-uscourts-dcd-279991-46-0.pdf). The file is 5 pages. The caption is Corporation for Public Broadcasting, et al. v. Donald J. Trump, et al., Case No. 1:25-cv-01305, United States District Court for the District of Columbia. The header is "Case 1:25-cv-01305-RDM Document 46 Filed 01/05/26." It is a joint status report. It is not an order. `raw/` holds no deposited copy. cpb.org did not resolve, so the press release quoted inside the report was not opened as its own page.
+
+## Kept
+
+Page 1. Pursuant to the Court's order dated November 14, 2025, the parties file the report and submit that the case is moot and should be dismissed. CPB submits that on December 10, 2025, the directors at a board meeting "unanimously voted to formally dissolve the corporation." CPB intends to file its notice of voluntary dissolution on or about January 15, 2026, and its articles of dissolution on or about January 30, 2026. The report cites D.C. Code § 29-412.02(g) for advance notice to the Office of Attorney General, and it says the articles are filed with the Mayor of D.C. through the Corporations Division. That Code section was not opened. The citation is the report's citation.
+
+Plaintiff Diane Kaplan resigned from the Board effective January 4, 2026. Her position is that the case no longer presents a live controversy. The defendants' position is that, given that resignation, the case is moot and the Court should dismiss it without prejudice.
+
+Page 2, paragraph 1. CPB states that on July 18, 2025, the House and the Senate approved the Rescissions Act of 2025, which rescinded forward-funded amounts for fiscal years 2026 and 2027, "eliminating roughly $1.1 billion in advance appropriations for CPB."
+
+Pages 2 and 3, paragraph 2. CPB states that it announced on August 1, 2025, an orderly wind-down, and it quotes a press release: the majority of staff positions will conclude with the close of the fiscal year on September 30, 2025, and a small transition team will remain through January 2026. The quoted address is a cpb.org pressroom URL. That page was not opened. The quotation is kept as the quotation in this report.
+
+Paragraph 3. On October 27, 2025, CPB filed a declaration of General Counsel Evan Slavitt in National Public Radio, Inc. v. Donald J. Trump, Civil Action No. 25-cv-1674-RDM, saying CPB was targeting ceasing operations and being wound down by December 31, 2025. That declaration was not opened. The sentence is this report's sentence.
+
+Paragraph 4 quotes a minute order of November 14, 2025: the parties shall file a joint status report on or before January 5, 2026, and further briefing on the cross-motions for summary judgment is stayed. The minute order was not opened as its own document. The quotation is kept as the quotation in this report.
+
+Paragraph 5 repeats the December 10, 2025 unanimous vote, the notice on or about January 15, 2026, and the articles on or about January 30, 2026. Paragraph 6 cites D.C. Code § 29-412.05 and says that after January 30, 2026, CPB anticipates paying remaining liabilities for several weeks. That Code section was not opened.
+
+Page 4. The parties request that the Court dismiss the case as moot. If the Court declines, they request another joint status report the earlier of 30 days or promptly after the articles are filed, and that the stay continue. The certificate of service says the report was filed via CM/ECF on January 5, 2026. Counsel appear for the Corporation, for Diane Kaplan, and for the defendants. No judge's signature and no "so ordered" line appear.
+
+## Not a finding, and not the credit guideline
+
+A claim that the Court found the Corporation dissolved, or found that roughly $1.1 billion was rescinded, is DROP. The PDF is the parties' request. It contains no order.
+
+CONTESTED with [[crs-r48545-public-broadcasting]], PDF page 4. The report says that on January 5, 2026, the board voted to dissolve. This report, filed January 5, 2026, says the unanimous vote was on December 10, 2025. The articles date matches: on or about January 30, 2026. The January 5 date on this PDF is the filing date, not the date the report gives for the vote. The January 5 press release the CRS report also cites was not opened. What CRS says about that announcement stays the CRS sentence.
+
+CONTESTED with [[pl-119-28-rescissions-act]]. The act was approved July 24, 2025, and it prints no dollar. This report says the House and the Senate approved the act on July 18, 2025, and it says the rescission eliminated roughly $1.1 billion. [[cpb-rescission-special-message-2025]] prints two proposed rescissions of $535,000,000 and does not print $1.1 billion or $1.07 billion. Those two lines add to $1,070,000,000. The CRS report calls that sum $1.07 billion. "Roughly $1.1 billion" stays this report's phrase. It does not replace the two lines, and it does not replace the act, which still prints no dollar.
+
+CONTESTED with the same CRS edition's vote sentences. The report says the House passed the act on June 12, 2025, by 214–212, and the Senate on July 17, 2025, by 51–48. This filing says the House and the Senate approved it on July 18, 2025. The roll calls were not opened. The three dates stay the sentences of the documents that print them.
+
+SUPERSEDED 2026-11-30, later cycle, for those roll calls. [[house-roll-call-168-hr4]], [[senate-roll-call-411-hr4]], and [[hres-590-hr4-concurrence]] were opened. The June 12 tally is 214 yeas and 212 nays. The July 17 tally is 51 yeas and 48 nays. The July 18 roll, 216 ayes and 213 noes, adopts the resolution that deems concurrence. This filing's July 18 sentence stays its own sentence. It does not replace those rolls.
+
+The report does not print a program-credit script or "Federal tax revenues." A claim that it is the 1992 section 20 guideline is DROP. It does not define "media" or "news."
+
+The December 10 vote, the January 15 notice, and the January 30 articles are CPB's statements of what the board did and of what management intends to file. The articles of dissolution were not opened. A claim that this report is the articles, or that the articles were filed on January 30, 2026, is DROP.
+
+SUPERSEDED 2026-12-07 for the unread-declaration sentence in paragraph 3. [[npr-v-trump-slavitt-second-supplemental-2025]] is Document 65-12, signed October 27, 2025. It prints both the December 31, 2025 target this paragraph reports and a practical target of December 19, 2025. This report does not print December 19. The December 31 sentence stays this report's sentence. The declaration's December 19 target is CONTESTED with the August 1 release's transition team through January 2026.
+
+SUPERSEDED 2026-12-01 for the Code sections this report cites, not for the articles. [[dc-code-29-412-dissolution]] was opened. § 29-412.02(g) requires a charitable corporation to give the Attorney General notice before it delivers articles to the Mayor, and it says that notice shall not delay the dissolution process. § 29-412.03(b) says a nonprofit corporation shall be dissolved upon the effective date of its articles of dissolution. § 29-412.05(a) lets a dissolved corporation discharge liabilities while it winds up. The report's "several weeks" is not in that subsection. The report's sentence that "a nonprofit corporation is required" to give the notice is broader than subsection (g), which names a charitable corporation. Whether the Corporation meets § 29-401.02(3) is not decided on the Code pages. [[dc-dnp-6-articles-of-dissolution]], the blank October 2022 form, separates the date dissolution was authorized from the effective date. The completed articles were not that form. An aggregator date of February 27, 2026, is not KEEP. A claim that the December 10 vote, or the "on or about January 30, 2026" intention, is the dissolution under § 29-412.03(b) is DROP.
+
+SUPERSEDED 2026-12-02 for the registrar row, not for this filing's dates. [[dlcp-corporate-registration-cpb]], file number 680555, status Dissolved, does not print December 10, 2025, January 15, 2026, January 30, 2026, or February 27, 2026. Its Effective Date is March 27, 1968, midnight Eastern. Those report dates stay the report's statements. They are not the articles' effective date.
+
+SUPERSEDED 2026-12-03 for a later stipulation that states a different month for the vote. [[npr-v-trump-remaining-claims-2026]], Document 87, page 3, says that "in January, 2026, CPB's Board of Directors voted to dissolve" and that the articles were filed thereafter. That sentence prints no day. It is CONTESTED with this report's December 10, 2025 unanimous vote. The July 17, 2026 minute order does not adopt either sentence. A claim that the Court replaced December 10 is DROP. This report's "on or about January 30, 2026" stays an intention. Document 87 does not print that date and does not print February 27 or February 28.
+
+SUPERSEDED 2026-11-30 for the press release quoted on pages 2 and 3 and for the January 14 order in this case. [[cpb-wind-down-release-2025]] is that August 1, 2025 release. Its staff sentence matches the quotation kept above: most positions conclude on September 30, 2025, and a small transition team remains through January 2026. [[cpb-dissolution-release-2026]] is the January 5 announcement. It says the board has voted and does not print December 10 or January 5 as the vote date. [[cpb-v-trump-dismissal-2026]] is the January 14, 2026 minute order dismissing this case as moot. It is the order. It is not a finding that the articles were filed. The January 4, 2026 resignation date in this report matches Document 23 in [[us-v-ross-dismissal-2026]].
