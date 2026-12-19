@@ -1,21 +1,37 @@
 # What Media Is and What Makes News Popular
 
-A Next.js skeleton for a research project on how news is defined, how outlets are paid, what makes a story travel, and which of those practices are documented.
+A static GitHub Pages site for the research wiki on how news is defined, how outlets are paid, what makes a story travel, and which of those practices are documented.
 
-The app is a home page: the title and a short introduction. Research notes live in `research/` and are not served by the app.
+The published site is meant to run at [https://acolyer13.github.io/media-and-news/](https://acolyer13.github.io/media-and-news/). It uses hash routes (`#/...`) and relative asset paths so it works under that project URL.
 
-## Run locally
+## Build
 
-```bash
-npm install
-npm run dev
-```
-
-The dev server listens on `0.0.0.0:38471`. Open [http://127.0.0.1:38471](http://127.0.0.1:38471).
+The compiler uses only Node.js built-in modules. No npm install is required.
 
 ```bash
-npm run build
+node scripts/build.js
 ```
+
+That writes `_site/`, including `_site/index.html` and `_site/.nojekyll`. Serve the folder with any static file server:
+
+```bash
+python3 -m http.server 8080 --directory _site
+```
+
+Then open [http://127.0.0.1:8080/](http://127.0.0.1:8080/).
+
+## What is compiled
+
+`scripts/build.js` reads an explicit allowlist of markdown files:
+
+- `research/research-brief.md`
+- `research/wiki/index.md` and `research/wiki/log.md`
+- 8 syntheses (`q1`–`q8`)
+- 137 sources
+- 30 entities
+- 6 concepts
+
+Lab scripts, `program.md`, and other files outside that allowlist are not published.
 
 ## Research
 
